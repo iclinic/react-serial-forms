@@ -1,3 +1,16 @@
+> [!WARNING]
+>
+> **Este repositório foi arquivado e não recebe mais manutenção.**
+>
+> - **Data de arquivamento:** 30/11/2026
+> - **Motivo:** Migração para Github EMU
+> - **Substituto:** https://github.com/iclinic-afya/react-serial-forms
+> - **Responsável pela decisão:** Aldemon Bonifácio (aldemon.bonifacio@afya.com.br)
+>
+> O código permanece disponível apenas para consulta histórica. Não serão aceitas issues, pull requests ou correções de segurança.
+> Em caso de dúvidas, entre em contato.
+>
+
 # Serial Forms
 
 ## **Deprecation Warning**: No longer maintaining
